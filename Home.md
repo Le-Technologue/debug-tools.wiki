@@ -19,7 +19,7 @@
 - `p [variable]` : prints a variable once. The C syntax fully applies so you can cast and dereference those, as well as try some dereferencing syntax. Great to fix, understand and test your pointers on pointers !
 - `disp [variable]` : keeps printing a variable throughout a function exec, even when you come back to this function.
 - `bt` : Backtrace, shows and numbers the stack frames. Allowing you to navigate in or out function calls / down or up the stack. Makes fixing segfaults a breeze !
-- `f [stack number]` : allows you to dive into any stack frame.
+- `f [stack number]` : allows you to dive into any stack frame / function call.
 
 ### How to use gdb to debug child process forks
 - Launch gdb with your program : ```gdb ./minishell```
