@@ -25,6 +25,7 @@
 - Launch gdb with your program : ```gdb ./minishell```
 - `set follow-fork-mode child`
 - Set a breakpoint in a function inside the child : `b child_proc`
-- Open the visual mode : `tui e`
+- Open the text user interface : `tui e`
+    - Tui display may get scrambled when your program outputs on stdout, don't panic and just refresh your display by scrolling inside the code preview window a bit.
 - Run `r`
 - When gdb meets a fork its sends a SIGTRAP signal, continue to resume execution : `c`
