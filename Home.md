@@ -1,6 +1,6 @@
 # debug-tools
 
-## Getting aquainted with gdb (and lldb)
+## Getting aquainted with gdb
 
 ### Main gdb commands
 - `r` : run or relaunch execution.
